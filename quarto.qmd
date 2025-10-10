@@ -1,0 +1,80 @@
+---
+title: "demo"
+author: "Judith Luna"
+format: gfm
+date: today
+editor: visual
+---
+
+# Texto (Markdown)
+Este es un documento de **prueba** con *todo lo pedido*.
+También podemos resaltar `código en línea`.
+
+# Matemática
+En línea: $E=mc^2$.
+
+
+Bloque:
+$$
+\sum_{i=1}^n i = \frac{n(n+1)}{2}
+$$
+
+
+# Listas
+- Uno
+- Dos
+- Tres
+
+
+1. Paso A
+2. Paso B
+3. Paso C
+
+
+# Figura hecha con R (visible)
+
+
+```{r}
+#| label: fig-cars
+#| fig-cap: "Gráfico simple con 'cars'"
+plot(cars, main = "cars: velocidad vs distancia", xlab = "speed", ylab = "dist")
+```
+
+
+# Figura desde archivo externo `imagenes-png.png` :
+
+
+![Imagen externa](imagenes-png.png)
+
+
+# Tabla en Markdown
+| Producto | Cantidad | Precio |
+|:---------|---------:|------:|
+| A | 2 | 10.0 |
+| B | 5 | 7.5 |
+| C | 1 | 12.0 |
+
+
+# Tabla generada con R (código oculto)
+
+
+```{r}
+#| echo: false
+#| label: tab-mtcars
+#| tbl-cap: "Primeras 6 filas de mtcars"
+knitr::kable(head(mtcars), caption = "Primeras 6 filas de mtcars")
+```
+
+
+# Bloques visibles, ocultos
+- **Visible** (muestra código y resultado):
+```{r}
+mean(1:10)
+```
+
+
+- **Oculto** (no muestra el código, solo el resultado):
+```{r}
+#| echo: false
+sum(1:5)
+```
