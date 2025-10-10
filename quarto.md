@@ -2,6 +2,17 @@
 Judith Luna
 2025-10-10
 
+- [Texto (Markdown)](#texto-markdown)
+- [Matemática](#matemática)
+- [Listas](#listas)
+- [Figura hecha con R (visible)](#figura-hecha-con-r-visible)
+- [Figura desde archivo externo `imagenes-png.png`
+  :](#figura-desde-archivo-externo-imagenes-pngpng-)
+- [Tabla en Markdown](#tabla-en-markdown)
+- [Tabla generada con R (código
+  oculto)](#tabla-generada-con-r-código-oculto)
+- [Bloques visibles, ocultos](#bloques-visibles-ocultos)
+
 # Texto (Markdown)
 
 Este es un documento de **prueba** con *todo lo pedido*. También podemos
@@ -64,7 +75,7 @@ Figure 1: Gráfico simple con ‘cars’
 
 Primeras 6 filas de mtcars
 
-# Bloques visibles, ocultos y silenciosos
+# Bloques visibles, ocultos
 
 - **Visible** (muestra código y resultado):
 

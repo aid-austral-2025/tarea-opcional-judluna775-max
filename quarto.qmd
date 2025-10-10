@@ -1,7 +1,9 @@
 ---
 title: "demo"
 author: "Judith Luna"
-format: gfm
+format:
+  gfm:
+    toc: true
 date: today
 editor: visual
 ---
